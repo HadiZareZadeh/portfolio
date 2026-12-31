@@ -81,7 +81,7 @@
           <div v-reveal class="card p-6">
             <h2 class="text-2xl font-semibold text-gray-900 mb-4">Summary</h2>
             <p class="text-gray-700 leading-relaxed">
-              Computer science graduate, freelancing as a developer since 2021. I mostly write Python and PHP: e-learning platforms in Laravel and Vue, automation for Android apps, and a Telegram bot. Alongside that I study machine learning (computer vision and NLP so far) and run language models locally. I'm looking for a backend, automation or Python role, ideally with some AI work in it.
+              I have a B.Sc. in Computer Science and have been freelancing since 2021. Most of my work has involved Python, PHP, Laravel and Vue, including two learning platforms, Android automation and a Flutter mobile app. I work on databases, search, authentication and payments as well as deployment on Linux. My more recent personal projects include a self-hosted WebRTC meeting app, reinforcement learning and machine learning experiments. I am interested in full-stack software engineering and applied AI, and open to relocation.
             </p>
           </div>
           
@@ -146,7 +146,7 @@
             <h2 class="text-2xl font-semibold text-gray-900 mb-6">Academic & Teaching Experience</h2>
             <div class="space-y-4">
               <div class="border-l-2 border-brand-600 pl-4">
-                <h3 class="font-medium text-gray-900">Teacher Assistant — Kashmar Higher Education Institute</h3>
+                <h3 class="font-medium text-gray-900">Teaching Assistant — Kashmar Higher Education Institute</h3>
                 <p class="text-gray-600 mb-2">2017-2020</p>
                 <p class="text-gray-600">Assisted in Introduction to Programming (C) and Advanced Programming (C++) - Dr. Yousef Zadeh</p>
               </div>
@@ -205,8 +205,8 @@
                 <h3 class="font-medium text-gray-900">Freelance Software Developer</h3>
                 <p class="text-gray-600 mb-2">2021 – Present</p>
                 <ul class="text-sm text-gray-600 space-y-1 ml-4 list-disc">
-                  <li>Build web platforms with Laravel and Vue, and a mobile app with Flutter.</li>
-                  <li>Write Python tools that automate Android apps and Telegram bots.</li>
+                  <li>Build web applications with Laravel and Vue, including database design, search, authentication and payment integration.</li>
+                  <li>Develop Python automation tools for Android using image recognition and concurrent emulator workflows; deploy and maintain applications on Linux servers.</li>
                   <li>See the <RouterLink to="/projects" class="text-brand-600 hover:text-brand-700">projects page</RouterLink> for the main examples.</li>
                 </ul>
               </div>
@@ -227,7 +227,7 @@
             <h2 class="text-2xl font-semibold text-gray-900 mb-4">Research & Publications</h2>
             <div class="space-y-3">
               <div class="text-gray-700">
-                • Co-developed a driving simulation game used in an IEEE-published study (Paper ID: 8712031)
+                • Co-author of the IEEE conference paper <a class="text-brand-600 hover:text-brand-700" href="https://doi.org/10.1109/DGRC.2018.8712031" target="_blank" rel="noopener noreferrer">Driving based on realistic map in the city of Torshiz</a> (2018). I worked on the gameplay logic and flow of the Unity driving simulation prototype.
               </div>
               <div class="text-gray-700">
                 • Looked into ways to improve HEFT-based load-balancing algorithms, building on IEEE paper 7881902
@@ -274,7 +274,7 @@
           <div v-reveal class="card p-6">
             <h2 class="text-2xl font-semibold text-gray-900 mb-4">Sports</h2>
             <div class="space-y-2">
-              <div class="text-gray-700">• Karate-do: 2nd Dan Black Belt, April 2005 - 2016</div>
+              <div class="text-gray-700">• Karate-do: 2nd Dan Black Belt, 2005–2016; nine gold medals</div>
               <div class="text-gray-700">• Volleyball: February 2025 - Present</div>
             </div>
           </div>
@@ -302,12 +302,12 @@ const convertToLetterGrade = (score) => {
 }
 
 const skillGroups = [
-  { title: 'Languages', items: ['Python (advanced)', 'PHP', 'JavaScript', 'TypeScript', 'Java', 'SQL', 'C#'] },
-  { title: 'Backend', items: ['Laravel', 'REST APIs', 'Sanctum auth', 'MySQL/MariaDB', 'PostgreSQL', 'Redis', 'Meilisearch', 'Laravel Reverb'] },
-  { title: 'Frontend', items: ['Vue 3', 'Inertia.js', 'HTML', 'CSS', 'Tailwind CSS', 'DaisyUI', 'Vite'] },
-  { title: 'Automation & Mobile', items: ['Appium (UiAutomator2)', 'ADB', 'Selenium', 'OpenCV', 'Flutter'] },
-  { title: 'Data & ML', items: ['NumPy', 'pandas', 'scikit-learn', 'PyTorch (basic)', 'TensorFlow/Keras (basic)', 'Ollama', 'llama.cpp'] },
-  { title: 'Tools', items: ['Git/GitHub', 'GitLab CI/CD', 'Linux (Ubuntu)', 'Apache', 'FFmpeg', 'Unit testing', 'Google Cloud (basic)'] },
+  { title: 'Languages', items: ['Python', 'PHP', 'JavaScript', 'TypeScript', 'SQL', 'Java', 'C', 'C++', 'C#'] },
+  { title: 'Backend', items: ['Laravel', 'REST APIs', 'Sanctum auth', 'MySQL/MariaDB', 'PostgreSQL', 'Redis', 'Meilisearch', 'Laravel Reverb', 'Express', 'SQLite', 'WebRTC', 'Socket.IO'] },
+  { title: 'Frontend', items: ['Vue 3', 'React', 'Inertia.js', 'HTML', 'CSS', 'Tailwind CSS', 'DaisyUI', 'Vite'] },
+  { title: 'Automation & Mobile', items: ['UiAutomator2', 'Appium', 'ADB', 'Selenium', 'OpenCV', 'Flutter'] },
+  { title: 'Data & ML', items: ['NumPy', 'pandas', 'scikit-learn', 'PyTorch', 'TensorFlow/Keras', 'Ollama', 'llama.cpp'] },
+  { title: 'Tools', items: ['Git/GitHub', 'GitLab CI/CD', 'Linux (Ubuntu)', 'Nginx', 'Apache', 'FFmpeg', 'Unit testing', 'Google Cloud (basic)'] },
   { title: 'AI-Assisted Development', items: ['ChatGPT', 'Cursor', 'Prototyping', 'Debugging'] }
 ]
 
