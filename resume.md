@@ -1,53 +1,72 @@
-Hadi ZareZadeh
-Software Developer  |  Python � Backend � Automation � Applied AI
-HadiZareZadeh00@gmail.com   |   linkedin.com/in/hadi-zare-zadeh   |   hadizarezadeh.github.io/portfolio
-PROFESSIONAL SUMMARY
-Software developer with a B.Sc. in Computer Science, working mainly in Python and PHP. Freelance since 2021, building full-stack web platforms with Laravel and Vue.js, a Flutter mobile app, and Python automation tools for Android. Also experiments with machine learning and locally hosted LLMs. Seeking software engineering roles in Python, backend development, automation, and applied AI.
-TECHNICAL SKILLS
-Languages	Python, PHP, JavaScript, TypeScript, Java, SQL; C, C++ and C# from coursework and game development
-Backend	Laravel, REST APIs, authentication and authorization (Laravel Sanctum), PostgreSQL, MySQL, SQLite, Redis, Meilisearch, Laravel Reverb
-Frontend	Vue.js 3, Inertia.js, TypeScript, HTML, CSS, Tailwind CSS, DaisyUI, Vite
-Mobile & Automation	Appium (UiAutomator2), ADB, Selenium, OpenCV, Flutter
-AI & Data	PyTorch, TensorFlow/Keras, NumPy, pandas, Ollama, llama.cpp; AI-assisted development (Claude, ChatGPT, Cursor)
-Tools & Infrastructure	Git, GitHub, GitLab CI/CD, Linux (Ubuntu), Apache, FFmpeg, Windows
-Interests	Computer vision, reinforcement learning, NLP, optimization algorithms, robotics, local AI infrastructure
-PROFESSIONAL EXPERIENCE
-Freelance Software Developer	2021 - Present
-    - Design and build full-stack web applications with Laravel, Vue.js, and Inertia.js, including search, authentication, role-based access, and payment gateway integration.
-    - Develop Python automation tools for Android using Appium, ADB, and OpenCV.
-Game Developer  Legend Company, Kashmar, Iran	2018 - 2020
-SELECTED PROJECTS
-Lyndakade - Online Learning Platform	2020 - 2023
-lyndakade.ir  �  Laravel 9, PHP, Vue.js 3, Inertia.js, Tailwind CSS, DaisyUI, Meilisearch, Flutter, Ubuntu, Apache
-    - Built a full-stack learning platform with a catalog of about 10,000 courses, 650 learning paths, 2,277 authors, and 1,527 subjects, in Persian and English.
-    - Implemented subscription-based course access, a separate download-credit system, signed download URLs, and embedded subtitles.
-    - Integrated Meilisearch for catalog search.
-    - Developed the Flutter mobile app (v2.1.7), including encrypted video handling.
-Academy ZareZadeh - Educational Platform	
-zarezadeh.academy  �  Laravel 12, PHP 8.2, Vue.js, Inertia.js, TypeScript, Tailwind CSS 4, Vite 7, PostgreSQL, Redis, Meilisearch
-    - Designed a multi-role platform (Student, Instructor, Admin) with authentication and authorization using Laravel Sanctum.
-    - Integrated the ZarinPal and Zibal payment gateways with Toman-based pricing.
-    - Added real-time communication with Laravel Reverb and search with Meilisearch.
-    - Built a Persian right-to-left interface with Jalali calendar support.
-    - Deployed on Ubuntu 24 without Docker, using GitLab Runner.
-Plato Farm Bot - Android Automation	2025
-Python, Appium (UiAutomator2), ADB, OpenCV
-    - Built a Python tool that automates the Plato Android app through Appium and ADB.
-    - Used OpenCV image matching to recognize on-screen elements.
-    - Managed Android emulators and ran multiple automation instances concurrently.
-Local AI Infrastructure - Personal Experiments	
-Ollama, llama.cpp, Qwen3-Coder, Gemma
-    - Ran open models locally for inference and exposed them through local APIs, including VS Code integrations.
-    - Explored multimodal models and offline AI setups.
-EDUCATION
-B.Sc. in Computer Science  Kashmar Higher Education Institute, Kashmar, Iran	2016 - 2020
-    - Teaching Assistant for Introduction to Programming (C) and Advanced Programming (C++), 2017 - 2020.
-    - Head of Education, Scientific Association, 2017 - 2020.
-    - Research projects and presentations on Evolutionary Algorithms and Genetic Algorithms (2019).
-    - Co-developed a driving simulation game used in an IEEE-published study (Paper ID 8712031).
-    - Investigated improvements to HEFT-based load-balancing algorithms, building on IEEE paper 7881902.
-    - Competed in ACM programming contests at Sharif University and Ferdowsi University (2018).
-ONLINE COURSEWORK
-LinkedIn Learning (self-study): Python for Data Science and Machine Learning, Parts 1-2; Deep Learning: Getting Started; Deep Learning Foundations: Natural Language Processing with TensorFlow; Machine Learning Foundations: Linear Algebra.
-LANGUAGES
-Persian - Native    English - B2 (self-assessed)    Spanish - approx. A2
+# Hadi ZareZadeh
+
+**Software Engineer | Full-stack development, Python & applied AI**
+
+Bandar-e Lengeh, Iran | Open to relocation | [Email](mailto:HadiZareZadeh00@gmail.com) | [GitHub](https://github.com/HadiZareZadeh) | [Portfolio](https://hadizarezadeh.github.io/portfolio/) | [LinkedIn](https://www.linkedin.com/in/hadi-zare-zadeh)
+
+[Current résumé (PDF)](public/Hadi_ZareZadeh_Resume.pdf)
+
+## Profile
+
+Computer Science graduate and freelance software developer. I started programming at nine and have since built web applications, mobile apps, automation tools and machine learning projects. My strongest experience is in Python and PHP/Laravel, with hands-on work across front-end development, databases and Linux deployment. I enjoy working through difficult technical problems and learning the tools needed to solve them.
+
+## Technical skills
+
+- **Languages:** Python, PHP, JavaScript, TypeScript, SQL, Java; C, C++ and C# (academic and game development)
+- **Web & mobile:** Laravel, Vue 3, Inertia.js, React, Flutter/Dart, REST APIs, WebRTC, Socket.IO
+- **Data & infrastructure:** PostgreSQL, MySQL, SQLite, Redis, Meilisearch, Git, Linux, Nginx, Apache, GitLab CI/CD
+- **AI & automation:** NumPy, pandas, scikit-learn, PyTorch, TensorFlow/Keras, OpenCV, ADB, UiAutomator2, Selenium
+
+## Professional experience
+
+### Freelance Software Developer (2021–Present)
+
+- Build web applications with Laravel and Vue, including database design, search, authentication and payment integration.
+- Develop Python automation tools for Android using image recognition and concurrent emulator workflows.
+- Deploy and maintain applications on Linux servers and work with Git-based development and CI/CD.
+
+### Game Developer | Legend Company, Kashmar, Iran (2018–2020)
+
+## Selected engineering projects
+
+### Academy ZareZadeh | Educational platform (2026)
+
+- Built a Laravel 12 and Vue 3 platform with separate student, instructor and administrator roles, token-based authentication, payments, real-time features and search.
+- Used PostgreSQL, Redis and Meilisearch; configured deployment on Ubuntu with GitLab Runner.
+
+### LyndaKade | E-learning platform (2020–2023, initial platform)
+
+- Built a bilingual learning platform with a catalog of about 10,000 courses and 650 learning paths; integrated course search, subscriptions and download access.
+- Developed its Flutter companion app with offline video downloads and encrypted media handling.
+
+### [Open Huddle](https://github.com/HadiZareZadeh/open-huddle) | Self-hosted video meetings (2026)
+
+- Built a browser-based meeting application for up to eight participants using React, TypeScript, Express, WebRTC and Socket.IO.
+- Implemented link-based rooms, real-time chat, access controls and coturn for media relay; documented Linux and Docker deployment.
+
+### [Pentago](https://github.com/HadiZareZadeh/pentagon) | Reinforcement learning (2026)
+
+- Implemented an AlphaZero-style agent for a 9×9 Pentago variant, using Monte Carlo Tree Search, a PyTorch policy/value network and parallel self-play. Added checkpointing, evaluation and a graphical interface.
+
+### Machine learning experiments | Python (2025)
+
+- [Linear and logistic regression in NumPy](https://github.com/HadiZareZadeh/ml-from-scratch-numpy), [genetic algorithm hyperparameter optimization](https://github.com/HadiZareZadeh/genetic-algorithm-hyperparameter-optimization), and [traditional versus neural methods for text classification](https://github.com/HadiZareZadeh/nlp-classical-vs-deep-learning).
+- Built a [configurable ML experiment pipeline](https://github.com/HadiZareZadeh/reproducible-ml-experiment-pipeline) and explored [Persian number-word normalization](https://github.com/HadiZareZadeh/persian-number-normalization). Earlier C++ and C# repositories include Dijkstra, A* and minimum spanning tree algorithms.
+
+## Education & research
+
+**B.Sc. Computer Science**, Kashmar Higher Education Institute, Iran (2016–2020)
+
+- Teaching Assistant for introductory C and advanced C++ programming (2017–2020); Head of Education, Scientific Association.
+- Earned 20/20 in Data Structures and Algorithms, Advanced Programming (C++) and Data Mining.
+- Researched evolutionary and genetic algorithms; investigated HEFT-based load-balancing approaches.
+
+**IEEE conference paper (2018):** E. Dolkhani and H. ZareZadeh, “Driving based on realistic map in the city of Torshiz”, IEEE DGRC. Contributed game logic and flow to the Unity driving simulation prototype. [DOI: 10.1109/DGRC.2018.8712031](https://doi.org/10.1109/DGRC.2018.8712031).
+
+## Competitions & achievements
+
+ACM programming competitions at Sharif University and Ferdowsi University (2018). Second-degree black belt in karate; nine gold medals.
+
+## Languages
+
+Persian (native), English (B2, self-assessed), Spanish (A2, approximate).
