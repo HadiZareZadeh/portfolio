@@ -11,13 +11,13 @@
                 Hadi ZareZadeh
               </h1>
               <p class="text-2xl lg:text-3xl text-gray-600 mt-4">
-                Software Developer · Python, Backend & Automation
+                Software Engineer · Full-stack Development, Python & Applied AI
               </p>
             </div>
             
             <div v-reveal class="space-y-6">
               <p class="text-lg text-gray-700 leading-relaxed">
-                Computer science graduate, freelancing as a developer since 2021. I mostly write Python and PHP: e-learning platforms in Laravel and Vue, automation for Android apps, and a Telegram bot. Alongside that I study machine learning (computer vision and NLP so far) and run language models locally. I'm looking for a backend, automation or Python role, ideally with some AI work in it.
+                I'm a computer science graduate and freelance software developer. I started programming at nine, and since 2021 I've built web platforms, mobile apps, automation tools and machine learning projects. Python and PHP are my main languages, but I'm just as interested in the problem as the technology. I enjoy working across the stack, from the interface to the database and deployment. I'm open to software engineering roles and relocation.
               </p>
               
               <div class="flex flex-col sm:flex-row gap-4">
