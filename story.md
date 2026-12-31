@@ -56,7 +56,7 @@ In the next session, she said:
 
 In my fourth semester, I joined Ms. Dolkhani's development team to build a 3D car racing game based on Kashmar's map using Unity. My role was Game Developer, and I was responsible for implementing the game logic and game flow. We were told to prepare a preview version of the game in order to receive equipment and high-end computers from the university.
 
-No matter how hard we tried, they did not keep their promise, because they didn't know how to make a profit from it. That's why we couldn't finish the game. However, the preview version was strong enough to publish a conference paper on IEEE (paper ID: 8712031), and still, they were not satisfied.
+No matter how hard we tried, they did not keep their promise, because they didn't know how to make a profit from it. That's why we couldn't finish the game. The preview version led to our IEEE conference paper, [Driving based on realistic map in the city of Torshiz](https://doi.org/10.1109/DGRC.2018.8712031) (2018).
 
 ## Chapter 6 — Finding My True Interest (Fifth–Sixth Semester, 2018–2019)
 
@@ -88,8 +88,10 @@ There were a few things I was known for at KHEI:
 
 ## Chapter 8 — Building Real Products (2020–Today)
 
-After graduating in 2020, I kept building. Since 2021 I have worked as a freelance developer, mostly in Python and PHP. I wrote Lyndakade, an online learning platform with about 10,000 courses in Persian and English, together with its Flutter mobile app, and later Academy ZareZadeh, a Laravel and Vue platform with real-time features and local payment gateways.
+After graduating in 2020, I kept building. Since 2021 I have worked as a freelance developer, mostly in Python and PHP. I wrote LyndaKade, an online learning platform with about 10,000 courses in Persian and English, together with its Flutter mobile app, and later Academy ZareZadeh, a Laravel and Vue platform with real-time features and local payment gateways. These projects taught me the importance of thinking about a system as a whole: how people use it, how the data is organized, and how the application runs in production.
 
 In parallel I wrote Python tools that automate Android apps and Telegram bots, which taught me a lot about concurrency, long-running processes and computer vision with OpenCV. Since 2023 I have used ChatGPT and Cursor to prototype faster, and I now study machine learning and run language models locally with Ollama and llama.cpp.
 
-What I want next is a team where I can do backend and automation work, with some AI in it, and keep learning from people better than me, the way I did at university.
+In 2025 I went back to machine learning fundamentals, implementing regression models in NumPy and exploring optimization, NLP, and reproducible experiments. In 2026 I worked on an AlphaZero-style Pentago agent and Open Huddle, a small self-hosted video meeting application. I enjoy both the mathematics and the engineering needed to turn an idea into a working program.
+
+What I want next is a team where I can take responsibility for real software engineering work and learn from other engineers, the way I did at university. I am open to full-stack development, Python, and applied AI roles, including relocation.
